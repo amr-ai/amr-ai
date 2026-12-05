@@ -1,8 +1,8 @@
-# Hi there! 👋 I'm Amr Mohamed
+# Amr Mohamed — AI/ML Engineer
 
 <div align="center">
 
-### 🤖 AI Engineer & Data Scientist  
+### AI Engineer & Data Scientist  
 **Machine Learning • Deep Learning • NLP • Generative AI • LLMs**
 
 <br>
@@ -19,15 +19,15 @@
 
 ## 🚀 About Me
 
-- 🔬 AI & Data Science Engineer focused on real-world solutions  
-- 🧠 Working with **Machine Learning & Deep Learning systems**  
-- 🗣️ Passionate about **NLP, LLMs, and Generative AI**  
-- 📊 Strong interest in **Data Science & data-driven decision making**  
-- 🌍 Building AI systems that are scalable and impactful  
+-  AI & Data Science Engineer focused on real-world solutions  
+-  Working with **Machine Learning & Deep Learning systems**  
+-  Passionate about **NLP, LLMs, and Generative AI**  
+-  Strong interest in **Data Science & data-driven decision making**  
+-  Building AI systems that are scalable and impactful  
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -48,50 +48,50 @@
 
 ---
 
-## 🎯 What I Do
+## What I Do
 
-### 🧠 Machine Learning & Deep Learning
+### Machine Learning & Deep Learning
 - Regression • Classification • Clustering  
 - CNNs • RNNs • Transformers  
 - Model optimization & feature engineering  
 
-### 🗣️ NLP & LLMs
+### NLP & LLMs
 - Chatbots & AI assistants 🤖  
 - Prompt engineering & fine-tuning  
 - Text classification & semantic search  
 
-### 🎨 Generative AI
+### Generative AI
 - Image & text generation systems  
 - LLM-based applications  
 - AI content creation tools  
 
-### 📊 Data Science
+### Data Science
 - Data cleaning & preprocessing  
 - Exploratory Data Analysis (EDA)  
 - Insight extraction & visualization  
 
-### 🚀 Deployment & MLOps
+### Deployment & MLOps
 - API development for ML models  
 - Dockerized AI services  
 - Cloud deployment (AWS basics)
 
 ---
 
-## 📈 Focus Areas
+## Focus Areas
 
 <div align="center">
 
-🤖 AI Systems Design  
-📊 Data Science Pipelines  
-🧠 LLM Applications  
-🎨 Generative AI Products  
-⚙️ End-to-End ML Solutions  
+ AI Systems Design  
+ Data Science Pipelines  
+ LLM Applications  
+ Generative AI Products  
+ End-to-End ML Solutions  
 
 </div>
 
 ---
 
-## 🌐 Let's Connect
+##  Let's Connect
 
 <div align="center">
 
@@ -105,7 +105,7 @@
 
 <div align="center">
 
-💡 *"Data is the fuel, AI is the engine, impact is the destination."*
+ *"Data is the fuel, AI is the engine, impact is the destination."*
 
 <br>
 
